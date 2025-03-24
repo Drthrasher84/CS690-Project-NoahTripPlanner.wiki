@@ -67,11 +67,11 @@ The app should allow users to:
     - NFR3: Should be easy to navigate via console prompts
 
 * UC4: Generate Trip Itinerary
-    - [FC1: View itinerary (🔴 High)]
+    - [FC1: View itinerary (🔴 High)](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/issues/4)
     - NFR1: Should be easy to navigate via console prompts
 
 * UC5: Share Itinerary
-    - [FC1: Export itinerary as text (🟡 Medium)]
+    - [FC1: Export itinerary as text (🟡 Medium)](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/issues/5)
     - NFR1: Should not require sign-in
     - NFR2: Should save file in common text format (e.g., .txt)
     - NFR3: Should be easy to navigate via console prompts
