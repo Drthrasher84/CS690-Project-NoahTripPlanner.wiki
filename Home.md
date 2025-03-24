@@ -48,7 +48,7 @@ The app should allow users to:
 # Use Cases
 
 - UC1: Add and View Hotel Details
-    - FR1: Add/Edit/Delete hotel details (🔴 High)
+    - [Add/Edit/Delete hotel details (🔴 High)](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/issues/1)
     - NFR1: Should not require a sign-in
     - NFR2: Should save/load data form disk automatically
     - NFR3: Should be easy to navigate via console prompts
