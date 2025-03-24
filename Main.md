@@ -54,24 +54,24 @@ The app should allow users to:
     - NFR3: Should be easy to navigate via console prompts
 
 - UC2: Add and View Restaurant Ideas
-    - [FR1: Add/Edit/Delete restaurant suggestions (🟡 Medium)](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/issues/2)
+    - [FR2: Add/Edit/Delete restaurant suggestions (🟡 Medium)](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/issues/2)
     - NFR1: Should not require sign-in
     - NFR2: Should save/load data from disk automatically
     - NFR3: Should handle up to 50 notes
     - NFR4: Should be easy to navigate via console prompts
 
 * UC3: Manage Trip Stops
-    - [FR1: Add/Edit/Delete trip stops (🔴 High)](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/issues/3)
+    - [FR3: Add/Edit/Delete trip stops (🔴 High)](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/issues/3)
     - NFR1: Should save/load data from disk automatically
     - NFR2: Should handle at least 20 stops
     - NFR3: Should be easy to navigate via console prompts
 
 * UC4: Generate Trip Itinerary
-    - [FR1: View itinerary (🔴 High)](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/issues/4)
+    - [FR4: View itinerary (🔴 High)](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/issues/4)
     - NFR1: Should be easy to navigate via console prompts
 
 * UC5: Share Itinerary
-    - [FR1: Export itinerary as text (🟡 Medium)](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/issues/5)
+    - [FR5: Export itinerary as text (🟡 Medium)](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/issues/5)
     - NFR1: Should not require sign-in
     - NFR2: Should save file in common text format (e.g., .txt)
     - NFR3: Should be easy to navigate via console prompts
