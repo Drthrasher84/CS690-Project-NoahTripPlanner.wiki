@@ -69,6 +69,6 @@ The app should allow users to:
 * UC5: Share Itinerary
     - [FR5: Export itinerary as text (🟡 Medium)](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/issues/5)
     - NFR2: Should be easy to navigate via console prompts
-    - NFR4: Should save file in common text format (e.g., .txt)
+    - NFR3: Should save file in common text format (e.g., .txt)
 
 ***
