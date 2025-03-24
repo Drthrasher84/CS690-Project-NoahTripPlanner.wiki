@@ -48,30 +48,30 @@ The app should allow users to:
 # Use Cases
 
 - UC1: Add and View Hotel Details
-    - FR1: Add/Edit/Delete hotel details
+    - FR1: Add/Edit/Delete hotel details (🔴 High)
     - NFR1: Should not require a sign-in
     - NFR2: Should save/load data form disk automatically
     - NFR3: Should be easy to navigate via console prompts
 
 - UC2: Add and View Restaurant Ideas
-    - FC1: Add/Edit/Delete restaurant suggestions
+    - FC1: Add/Edit/Delete restaurant suggestions (🟡 Medium)
     - NFR1: Should not require sign-in
     - NFR2: Should save/load data from disk automatically
     - NFR3: Should handle up to 50 notes
     - NFR4: Should be easy to navigate via console prompts
 
 * UC3: Manage Trip Stops
-    - FC1: Add/Edit/Delete trip stops
+    - FC1: Add/Edit/Delete trip stops (🔴 High)
     - NFR1: Should save/load data from disk automatically
     - NFR2: Should handle at least 20 stops
     - NFR3: Should be easy to navigate via console prompts
 
 * UC4: Generate Trip Itinerary
-    - FC1: View itinerary
+    - FC1: View itinerary (🔴 High)
     - NFR1: Should be easy to navigate via console prompts
 
 * UC5: Share Itinerary
-    - FC1: Export itinerary as text
+    - FC1: Export itinerary as text (🟡 Medium)
     - NFR1: Should not require sign-in
     - NFR2: Should save file in common text format (e.g., .txt)
     - NFR3: Should be easy to navigate via console prompts
