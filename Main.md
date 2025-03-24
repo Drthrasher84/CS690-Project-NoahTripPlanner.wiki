@@ -15,17 +15,17 @@ The app should allow users to:
 
 - UC1: Add and View Hotel Details
     - [FR1: Add/Edit/Delete hotel details (🔴 High)](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/issues/1)
-    - NFR1: Should not require a sign-in
+    - [NFR1: Should not require sign-in (🔴 High)](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/issues/6)
     - NFR2: Should be easy to navigate via console prompts
 
 - UC2: Add and View Restaurant Ideas
     - [FR2: Add/Edit/Delete restaurant suggestions (🟡 Medium)](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/issues/2)
-    - NFR1: Should not require sign-in
+    - [NFR1: Should not require sign-in (🔴 High)](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/issues/6)
     - NFR2: Should be easy to navigate via console prompts
 
 - UC3: Manage Trip Stops
     - [FR3: Add/Edit/Delete trip stops (🔴 High)](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/issues/3)
-    - NFR1: Should not require sign-in
+    - [NFR1: Should not require sign-in (🔴 High)](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/issues/6)
     - NFR2: Should be easy to navigate via console prompts
 
 - UC4: Generate Trip Itinerary
