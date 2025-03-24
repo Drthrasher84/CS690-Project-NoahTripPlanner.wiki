@@ -48,30 +48,30 @@ The app should allow users to:
 # Use Cases
 
 - UC1: Add and View Hotel Details
-    - [FC1: Add/Edit/Delete hotel details (🔴 High)](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/issues/1)
+    - [FR1: Add/Edit/Delete hotel details (🔴 High)](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/issues/1)
     - NFR1: Should not require a sign-in
     - NFR2: Should save/load data form disk automatically
     - NFR3: Should be easy to navigate via console prompts
 
 - UC2: Add and View Restaurant Ideas
-    - [FC1: Add/Edit/Delete restaurant suggestions (🟡 Medium)](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/issues/2)
+    - [FR1: Add/Edit/Delete restaurant suggestions (🟡 Medium)](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/issues/2)
     - NFR1: Should not require sign-in
     - NFR2: Should save/load data from disk automatically
     - NFR3: Should handle up to 50 notes
     - NFR4: Should be easy to navigate via console prompts
 
 * UC3: Manage Trip Stops
-    - [FC1: Add/Edit/Delete trip stops (🔴 High)](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/issues/3)
+    - [FR1: Add/Edit/Delete trip stops (🔴 High)](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/issues/3)
     - NFR1: Should save/load data from disk automatically
     - NFR2: Should handle at least 20 stops
     - NFR3: Should be easy to navigate via console prompts
 
 * UC4: Generate Trip Itinerary
-    - [FC1: View itinerary (🔴 High)](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/issues/4)
+    - [FR1: View itinerary (🔴 High)](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/issues/4)
     - NFR1: Should be easy to navigate via console prompts
 
 * UC5: Share Itinerary
-    - [FC1: Export itinerary as text (🟡 Medium)](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/issues/5)
+    - [FR1: Export itinerary as text (🟡 Medium)](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/issues/5)
     - NFR1: Should not require sign-in
     - NFR2: Should save file in common text format (e.g., .txt)
     - NFR3: Should be easy to navigate via console prompts
