@@ -54,14 +54,14 @@ The app should allow users to:
     - NFR3: Should be easy to navigate via console prompts
 
 - UC2: Add and View Restaurant Ideas
-    - [FC1: Add/Edit/Delete restaurant suggestions (🟡 Medium)]
+    - [FC1: Add/Edit/Delete restaurant suggestions (🟡 Medium)](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/issues/2)
     - NFR1: Should not require sign-in
     - NFR2: Should save/load data from disk automatically
     - NFR3: Should handle up to 50 notes
     - NFR4: Should be easy to navigate via console prompts
 
 * UC3: Manage Trip Stops
-    - [FC1: Add/Edit/Delete trip stops (🔴 High)]
+    - [FC1: Add/Edit/Delete trip stops (🔴 High)](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/issues/3)
     - NFR1: Should save/load data from disk automatically
     - NFR2: Should handle at least 20 stops
     - NFR3: Should be easy to navigate via console prompts
