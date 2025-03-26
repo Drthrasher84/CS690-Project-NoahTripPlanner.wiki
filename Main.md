@@ -38,3 +38,7 @@ The app should allow users to:
     - [NFR3: Should save file in common text format (e.g., .txt) (🟢 Low)](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/issues/8)
 
 ***
+# Constraints
+
+- Must use .NET 8
+- Must be a console application 
