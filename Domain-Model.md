@@ -1,1 +1,1 @@
-![Trip Planner (1)](https://github.com/user-attachments/assets/58fe9317-c789-4947-8116-b2c4c61637d1)
+![Trip Planner (2)](https://github.com/user-attachments/assets/07afe3e0-5764-48d3-9154-476b45c475e2)
