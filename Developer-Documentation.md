@@ -4,7 +4,7 @@ This document explains how to download and run the Noah Trip Planner console app
 
 ---
 
-## SDKs & Tools
+### SDKs & Tools
 - [.NET 8 SDK](https://dotnet.microsoft.com/en-us/download)
 - Terminal access (Windows Command Prompt, PowerShell, or macOS/Linux terminal)
 
