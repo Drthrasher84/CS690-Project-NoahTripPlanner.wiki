@@ -17,7 +17,7 @@ This document explains how to download and run the Noah Trip Planner console app
 
 ### Extract the file
 * Locate the TripPlannerProject.zip in your downloads folder
-     * Extra the file by right clicking the zip file and selecting `Extract All...`
+     * Extract the file by right clicking the zip file and selecting `Extract All...`
 * Run the Program
      * Open your terminal of choice (e.g. Windows PowerShell)
      * Navigate to file where the application was saved (Example: `C:\Users\drthr\Downloads\TripPlannerProject`)
