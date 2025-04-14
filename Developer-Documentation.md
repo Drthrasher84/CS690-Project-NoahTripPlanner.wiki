@@ -5,14 +5,15 @@ This document explains how to download and run the Noah Trip Planner console app
 ---
 
 ### SDKs & Tools
-- [.NET 8 SDK](https://dotnet.microsoft.com/en-us/download)
+- You need to have [.NET 8 SDK](https://dotnet.microsoft.com/en-us/download)
 - Terminal access (Windows Command Prompt, PowerShell, or macOS/Linux terminal)
+- Must have internet access
 
 ---
 
-### Clone the Repository
-* Run the following command to clone it in your local
-     * `git clone https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner`
+### Download the Program
+* Open the latest release on CS690-Final Project
+* Or you may click the [link](https://github.com/Drthrasher84/CS690-NoahTripPlanner/releases/tag/v1.0.0) to access it from the Deployment Documentation.
 
 ### Testing
 * CD into the solution folder
