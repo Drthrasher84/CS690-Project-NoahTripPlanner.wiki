@@ -21,19 +21,6 @@ This document explains how to download and run the Noah Trip Planner console app
 * Run the Program
      * Open your terminal of choice (e.g. Windows PowerShell)
      * Navigate to file where the application was saved (Example: `C:\Users\drthr\Downloads\TripPlannerProject`)
-     * `dotnet run`
+     * `dotnet TripPlannerApp.dll`
 
-### Development
-The repository is protected so you can not directly commit to the main branch.  Please follow the steps to contribute to the project:
-* Create a branch
-* Do you changes
-* Test locally and make sure they pass
-* Commit/push your branch
-* Create a pull request
-
-### Making a release
-* Inside the solution directory
-     * dotnet publish
-     * `zip -r TripPlannerProject *` to create the zip file of the executables
-* Create a new release in GitHub with the appropriate version number and notes
 
