@@ -13,20 +13,15 @@ This document explains how to download and run the Noah Trip Planner console app
 
 ### Download the Program
 * Open the latest release on CS690-Final Project
-* Or you may click the [link](https://github.com/Drthrasher84/CS690-NoahTripPlanner/releases/tag/v1.0.0) to access it from the Deployment Documentation.
+* Or you may click the [link](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/releases/tag/v1.0.0) to access it from the Deployment Documentation.
 
-### Testing
-* CD into the solution folder
-     * `cd CS690-NoahTripPlanner/TripPlannerApp`
-* Run the test command
-     * `dotnet test`
-If you can see the test passing, you successfully have the development enviroment
-
-### Running 
-* Go Inside the project directory
-    * `cd TripPlannerProject` CD into solution
-    * `cd TripPlannerApp` CD into project
-    * `dotnet run`
+### Extract the file
+* Locate the TripPlannerProject.zip in your downloads folder
+     * Extra the file by right clicking the zip file and selecting `Extract All...`
+* Run the Program
+     * Open your terminal of choice (e.g. Windows PowerShell)
+     * Navigate to file where the application was saved (Example: `C:\Users\drthr\Downloads\TripPlannerProject`)
+     * `dotnet run`
 
 ### Development
 The repository is protected so you can not directly commit to the main branch.  Please follow the steps to contribute to the project:
