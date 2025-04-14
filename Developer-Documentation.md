@@ -12,7 +12,7 @@ This document explains how to download and run the Noah Trip Planner console app
 ---
 
 ### Download the Program
-* Open the latest release on CS690-Final Project
+* Open the latest release on [CS690-Final Project](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/releases/tag/v1.0.0)
 * Or you may click the [link](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/releases/tag/v1.0.0) to access it from the Deployment Documentation.
 
 ### Extract the file
