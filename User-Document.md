@@ -4,12 +4,7 @@ This guide explains how to run and use the Noah Trip Planner console application
 
 ## How to Run the Application
 
-1. Open a terminal or command prompt  
-2. Navigate to the project folder and run:
-   ```bash
-   cd TripPlannerApp
-   dotnet run
-   ```
+Follow the steps in the [Deployment Document](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/wiki/Developer-Documentation) to you in your local.
 
 ## Main Menu
 
@@ -30,6 +25,13 @@ Enter your choice:
 ### 1. Manage Hotels
 - Add hotel name, address, check-in/out time, and assigned day
 - View, edit, or delete hotel entries
+
+Example of Adding New Hotel: <img width="160" alt="image" src="https://github.com/user-attachments/assets/e4425c7a-bc91-4319-b497-6906a8c45546" />
+
+Example of Information for New Hotel: <img width="296" alt="image" src="https://github.com/user-attachments/assets/976eea0d-12ac-45ed-9540-4b7c479d1311" />
+
+Example of how to delete an entry: <img width="513" alt="image" src="https://github.com/user-attachments/assets/de3c276a-a878-43e5-94de-35c54b2ed3a0" />
+
 
 ### 2. Manage Trip Stops
 - Add stop name, notes, and assigned day
