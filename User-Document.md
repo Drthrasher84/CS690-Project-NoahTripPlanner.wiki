@@ -1,14 +1,19 @@
 # Noah Trip Planner – User Guide (v1.0.0)
 
-This guide explains how to run and use the Noah Trip Planner console application to organize stops, hotels, and restaurants by day.
+Welcome to the **Noah Trip Planner** console application. This tool helps you organize your trip by managing hotels, stops, and restaurants, all grouped by day.
 
-## How to Run the Application
+---
 
-Follow the steps in the [Deployment Document](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/wiki/Developer-Documentation) to you in your local.
+## 🚀 How to Run the Application
 
-## Main Menu
+Follow the steps in the [Deployment Document](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/wiki/Developer-Documentation) to run the application on your local machine.
 
-```
+---
+
+## 🧭 Main Menu
+
+Upon launching the app, you will see the following main menu:
+
 Noah's Trip Planning Assistant
 
 1. Manage Hotels
@@ -18,38 +23,61 @@ Noah's Trip Planning Assistant
 5. Exit
 
 Enter your choice:
-```
 
-## Features
+---
 
-### 1. Manage Hotels
+## ✨ Features
+
+### 1. 🏨 Manage Hotels
 - Add hotel name, address, check-in/out time, and assigned day
 - View, edit, or delete hotel entries
 
-Example of Adding New Hotel: <img width="160" alt="image" src="https://github.com/user-attachments/assets/e4425c7a-bc91-4319-b497-6906a8c45546" />
+**Adding a New Hotel:**  
+This screen prompts for hotel details like name, address, and day.  
+![Add Hotel](https://github.com/user-attachments/assets/e4425c7a-bc91-4319-b497-6906a8c45546)
 
-Example of Information for New Hotel: <img width="296" alt="image" src="https://github.com/user-attachments/assets/976eea0d-12ac-45ed-9540-4b7c479d1311" />
+**Hotel Information Input:**  
+An example of completed input with check-in and check-out times.  
+![Hotel Info](https://github.com/user-attachments/assets/976eea0d-12ac-45ed-9540-4b7c479d1311)
 
-Example of how to delete an entry: <img width="513" alt="image" src="https://github.com/user-attachments/assets/de3c276a-a878-43e5-94de-35c54b2ed3a0" />
+**Deleting a Hotel Entry:**  
+Choose the entry number to remove a hotel from your list.  
+![Delete Hotel](https://github.com/user-attachments/assets/de3c276a-a878-43e5-94de-35c54b2ed3a0)
 
+---
 
-### 2. Manage Trip Stops
+### 2. 📍 Manage Trip Stops
 - Add stop name, notes, and assigned day
 - View, edit, or delete stop entries
 
-### 3. Manage Restaurants
+**Adding a New Stop:**
+This screen prompts for stop details like name, day of visit, and an optional notes field.
+![Add Stop](https://github.com/user-attachments/assets/8067b80e-fd40-48b4-b51d-64e827556aee)
+
+**Editing and Deleting Stops is the same as in the Hotel Entry.**
+---
+
+### 3. 🍽️ Manage Restaurants
 - Add restaurant name, location, and assigned day
 - View, edit, or delete restaurant entries
 
-## View Itinerary
+**Adding a New Restaurant**
+This screen prompts for details to add a restaurant such as name, location, and day of visit.
+![Add Restaurant](https://github.com/user-attachments/assets/7f794a54-da30-4c9b-904f-6216c697ac0c)
 
-The itinerary groups all entries by day. For each day, it lists:
-- 🏨 Hotel (if available)
-- 🍽️ Restaurants
-- 📍 Stops
+**Editing and Deleting Restaurants is the same as in the Hotel Entry.**
+---
 
-### Example Output:
-```
+## 📅 View Itinerary
+
+The itinerary feature groups all entries by day and displays them in order. For each day, the following are listed:
+- 🏨 **Hotel** (if available)
+- 🍽️ **Restaurants**
+- 📍 **Stops**
+
+### Example Output
+
+```plaintext
 --- Trip Itinerary (Grouped by Day) ---
 
 📅 Monday
@@ -59,9 +87,9 @@ The itinerary groups all entries by day. For each day, it lists:
   📍 Stops:
     - Ball State University (Free Campus Tour)
 ```
+---
 
 ## Notes
-
-- This version does **not** save your entries between runs.
-- All information is in-memory only and resets after closing the app.
-- A future version will support saving and exporting your trip.
+_This version does not save your entries between runs._
+_All data is stored in memory only and is lost when the app is closed._
+_A future version will support saving and exporting your trip data._
