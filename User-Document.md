@@ -54,7 +54,8 @@ Choose the entry number to remove a hotel from your list.
 This screen prompts for stop details like name, day of visit, and an optional notes field.
 ![Add Stop](https://github.com/user-attachments/assets/8067b80e-fd40-48b4-b51d-64e827556aee)
 
-**Editing and Deleting Stops is the same as in the Hotel Entry.**
+`**Editing and Deleting Stops is the same as in the Hotel Entry.**`
+
 ---
 
 ### 3. 🍽️ Manage Restaurants
@@ -65,7 +66,8 @@ This screen prompts for stop details like name, day of visit, and an optional no
 This screen prompts for details to add a restaurant such as name, location, and day of visit.
 ![Add Restaurant](https://github.com/user-attachments/assets/7f794a54-da30-4c9b-904f-6216c697ac0c)
 
-**Editing and Deleting Restaurants is the same as in the Hotel Entry.**
+`**Editing and Deleting Restaurants is the same as in the Hotel Entry.**`
+
 ---
 
 ## 📅 View Itinerary
