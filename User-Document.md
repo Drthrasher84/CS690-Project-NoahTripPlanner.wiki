@@ -4,13 +4,13 @@ Welcome to the **Noah Trip Planner** console application. This tool helps you or
 
 ---
 
-## 🚀 How to Run the Application
+## How to Run the Application
 
 Follow the steps in the [Deployment Document](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/wiki/Developer-Documentation) to run the application on your local machine.
 
 ---
 
-## 🧭 Main Menu
+##  Main Menu
 
 Upon launching the app, you will see the following main menu:
 
@@ -26,7 +26,7 @@ Enter your choice:
 
 ---
 
-## ✨ Features
+## Features
 
 ### 1. 🏨 Manage Hotels
 - Add hotel name, address, check-in/out time, and assigned day
