@@ -1,4 +1,4 @@
-# Noah Trip Planner – User Guide (v1.0.0)
+# Noah Trip Planner – User Guide (v2.0.0)
 
 Welcome to the **Noah Trip Planner** console application. This tool helps you organize your trip by managing hotels, stops, and restaurants, all grouped by day.
 
@@ -91,7 +91,14 @@ The itinerary feature groups all entries by day and displays them in order. For 
 ```
 ---
 
+### Export Itinerary
+
+The itinerary can be exported as a plain-text `.txt` file for printing or sharing.
+
+When prompted, enter a filename (e.g., `itinerary.txt`), and the file will be created in the current directory.
+
+---
+
 ## Notes
 _This version does not save your entries between runs._
 _All data is stored in memory only and is lost when the app is closed._
-_A future version will support saving and exporting your trip data._
