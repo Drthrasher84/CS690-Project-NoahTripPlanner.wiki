@@ -1,3 +1,3 @@
 # Architecture Diagram
 ***
-![Architecture Design (3)](https://github.com/user-attachments/assets/0766f283-7c91-44dd-80da-b955129661e1)
+![Architecture Design 3](https://github.com/user-attachments/assets/8748e120-a9f6-4079-8d11-ef6250d2796b)
