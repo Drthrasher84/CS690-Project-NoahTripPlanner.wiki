@@ -1,6 +1,4 @@
-# Deployment – v2.0.0
-
-This document explains how to download and run the Noah Trip Planner console application.
+## This document explains how to download and run the Noah Trip Planner console application.
 
 ---
 
