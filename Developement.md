@@ -60,7 +60,7 @@ zip -r TripPlannerApp-v2.0.0.zip *
 
 ---
 
-## Development
+### Development
 
 The repository is protected so you can not directly commit to the main branch. Please follow the steps to contribute to the project:
 * Create a branch
