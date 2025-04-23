@@ -9,7 +9,7 @@ TripPlannerApp/
 ├── Program.cs          // Console menu
 
 TripPlanner.Tests/
-├── TripPlannerTests.cs // xUnit test suite
+├── TripPlannerTests.cs        // xUnit test suite
 ├── ItineraryFormatterTests.cs // Format Output test
 ```
 
