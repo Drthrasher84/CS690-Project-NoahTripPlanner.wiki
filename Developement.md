@@ -60,10 +60,12 @@ zip -r TripPlannerApp-v2.0.0.zip *
 
 ---
 
-## Final Notes
+## Development
 
-- For best results, use the **release ZIP** to run the app.
-- The "Source Code (zip)" on GitHub is auto-generated and does **not** include compiled output.
-- Use the GitHub Issues tab to provide feedback or report bugs.
-
+The repository is protected so you can not directly commit to the main branch. Please follow the steps to contribute to the project:
+* Create a branch
+* Do your changes
+* Test Locally and make sure they pass
+* Commit/push your branch
+* Create a pull request
 ---
