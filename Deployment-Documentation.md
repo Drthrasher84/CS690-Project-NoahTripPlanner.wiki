@@ -10,8 +10,8 @@
 ---
 
 ### Download the Program
-* Open the latest release on [CS690-Final Project](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/releases/tag/v1.0.0)
-* Or you may click the [link](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/releases/tag/v1.0.0) to access it from the Deployment Documentation.
+* Open the latest release on [CS690-Final Project](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/releases/tag/v3.0.0)
+* Or you may click the [link](https://github.com/Drthrasher84/CS690-Project-NoahTripPlanner/releases/tag/v3.0.0) to access it from the Deployment Documentation.
 
 ### Extract the file
 * Locate the TripPlannerProject.zip in your downloads folder
