@@ -56,7 +56,7 @@ dotnet publish
 ```
 Then to zip for GitHub release:
 ```bash
-zip -r TripPlannerApp-v2.0.0.zip *
+zip -r TripPlannerApp-vX.X.X.zip *
 ```
 
 ---
