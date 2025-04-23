@@ -47,6 +47,17 @@ Test support functions:
 
 ---
 
+### Development
+
+The repository is protected so you can not directly commit to the main branch. Please follow the steps to contribute to the project:
+* Create a branch
+* Do your changes
+* Test Locally and make sure they pass
+* Commit/push your branch
+* Create a pull request
+
+---
+
 ### Build for Release
 
 Use this to generate distributable files:
@@ -59,14 +70,4 @@ Then to zip for GitHub release:
 zip -r TripPlannerApp-vX.X.X.zip *
 ```
 
----
-
-### Development
-
-The repository is protected so you can not directly commit to the main branch. Please follow the steps to contribute to the project:
-* Create a branch
-* Do your changes
-* Test Locally and make sure they pass
-* Commit/push your branch
-* Create a pull request
 ---
