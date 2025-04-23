@@ -13,6 +13,11 @@ TripPlanner.Tests/
 ```
 
 ---
+### Get Started
+- Run the following command to clone it in your local
+   - `git clone https://github.com/YourRepo/TripPlannerProject.git` 
+
+---
 
 ### Modules Explained
 
