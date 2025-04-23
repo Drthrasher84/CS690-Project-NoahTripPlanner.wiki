@@ -10,6 +10,7 @@ TripPlannerApp/
 
 TripPlanner.Tests/
 ├── TripPlannerTests.cs // xUnit test suite
+├── ItineraryFormatterTests.cs // Format Output test
 ```
 
 ---
