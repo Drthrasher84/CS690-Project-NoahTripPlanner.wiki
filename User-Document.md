@@ -1,4 +1,4 @@
-# Noah Trip Planner – User Guide (v2.0.0)
+# Noah Trip Planner – User Guide (v3.0.0)
 
 Welcome to the **Noah Trip Planner** console application. This tool helps you organize your trip by managing hotels, stops, and restaurants, all grouped by day.
 
